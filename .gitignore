@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data (download from Kaggle, don't commit)
+data/
+*.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
